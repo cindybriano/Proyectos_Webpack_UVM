@@ -1,0 +1,7 @@
+id,titulo,solicitante,categoria,prioridad,estado,fecha,descripcion
+ST-001,Impresora sin conexión,Administración,Hardware,Media,Pendiente,2026-12-01,Revisar conexión y cola de impresión.
+ST-002,Instalación de software,Recursos Humanos,Software,Baja,Resuelto,2026-12-02,Instalar herramientas de oficina.
+ST-003,Restablecer contraseña,Finanzas,Accesos,Alta,Resuelto,2026-12-02,Restablecer el acceso a la cuenta.
+ST-004,Conexión Wi-Fi intermitente,Ventas,Redes,Alta,En proceso,2026-12-03,Verificar cobertura y punto de acceso.
+ST-005,Equipo lento,Contabilidad,Hardware,Media,Pendiente,2026-12-04,Revisar rendimiento y almacenamiento.
+ST-006,Actualización de antivirus,Administración,Software,Media,Resuelto,2026-12-05,Instalar las últimas actualizaciones.

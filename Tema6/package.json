@@ -1,0 +1,27 @@
+{
+  "name": "actividad4-soporte-ti",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gestión de tickets de soporte técnico con Webpack y PWA",
+  "scripts": {
+    "build": "webpack --mode production",
+    "start": "npm run build && npm run serve",
+    "serve": "node server.js"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.9",
+    "lodash": "^4.17.21",
+    "papaparse": "^5.5.3"
+  },
+  "devDependencies": {
+    "copy-webpack-plugin": "^13.0.0",
+    "css-loader": "^7.1.2",
+    "html-webpack-plugin": "^5.6.3",
+    "mini-css-extract-plugin": "^2.9.2",
+    "sass": "^1.86.0",
+    "sass-loader": "^16.0.5",
+    "webpack": "^5.98.0",
+    "webpack-cli": "^6.0.1",
+    "workbox-webpack-plugin": "^7.3.0"
+  }
+}

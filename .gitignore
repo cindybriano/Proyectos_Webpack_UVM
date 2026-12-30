@@ -1,0 +1,25 @@
+# Dependencias y compilaciones de todos los proyectos
+node_modules/
+bower_components/
+dist/
+build/
+coverage/
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+
+# Variables de entorno y claves (se conserva la plantilla vacía)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Datos locales y archivos temporales
+notes.json
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+{
+  "name": "practica-3-notas",
+  "version": "1.0.0",
+  "description": "Practica 3: uso del sistema de archivos y argumentos con Node.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node app.js --help"
+  },
+  "dependencies": {
+    "yargs": "17.2.1"
+  },
+  "private": true
+}

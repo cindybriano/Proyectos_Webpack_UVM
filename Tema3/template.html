@@ -1,0 +1,36 @@
+
+<body>
+    <div id="div">
+        <h1>Mi primer template</h1>
+    </div>
+
+    <template id="template">
+        <h1>Desde el template</h1>
+    </template>
+
+    <template id="lista">
+        <li>
+            <span>Hola:</span>
+            <span>X</span>
+        </li>
+    </template>
+
+    <ul id="ul">
+    </ul>
+
+    <script>
+        const template = document.querySelector('#template');
+        const templateClone = document.importNode(template.content, true);
+
+        document.body.appendChild(templateClone);
+
+        const lista = ['juan', 'pedro', 'carlos', 'sofia', 'mayte', 'luis'];
+        const listaTemplate = document.querySelector('#lista');
+
+        lista.forEach((nombre) => {
+            const templateClone = document.importNode(listaTemplate.content, true);
+            templateClone.querySelectorAll('span')[1].innerText = nombre;
+            ul.appendChild(templateClone);
+        });
+    </script>
+</body>

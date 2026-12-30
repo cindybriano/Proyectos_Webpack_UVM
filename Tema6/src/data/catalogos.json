@@ -1,0 +1,5 @@
+{
+  "categorias": ["Hardware", "Software", "Redes", "Accesos"],
+  "prioridades": ["Baja", "Media", "Alta"],
+  "estados": ["Pendiente", "En proceso", "Resuelto"]
+}

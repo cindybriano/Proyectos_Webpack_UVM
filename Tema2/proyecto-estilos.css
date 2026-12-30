@@ -1,0 +1,764 @@
+body {
+
+    /* Color de fondo general */
+    background-color: #f7f6f6;
+
+    /* Color principal del texto */
+    color: #333;
+
+    /* Tipo de letra */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Evita que aparezca scroll horizontal */
+    overflow-x: hidden;
+}
+
+#contenedor {
+
+    /* Ancho máximo */
+    width: 100%;
+
+    /* Centra el contenido */
+    margin: 0 auto;
+}
+
+/* =====================================================
+   ENCABEZADO
+   ===================================================== */
+
+/* Contenedor principal del logo y menú */
+#cabecera {
+    width: 78%;
+    height: 90px;
+
+    /* Centra todo el encabezado horizontalmente */
+    margin: 0 auto;
+
+    /* Coloca logo y menú uno junto al otro */
+    display: flex;
+
+    /* Centra los elementos verticalmente */
+    align-items: center;
+
+    /* Separa el logo del menú */
+    justify-content: space-between;
+}
+
+
+/* =====================================================
+   LOGOTIPO
+   ===================================================== */
+
+/* Contenedor del logo */
+.logo {
+    width: 180px;
+}
+
+/* Imagen del logo */
+.logo img {
+    width: 120px;
+    height: auto;
+
+    /* Evita espacios innecesarios */
+    display: block;
+}
+
+
+/* =====================================================
+   MENÚ DE NAVEGACIÓN
+   ===================================================== */
+
+#menu {
+    /* Hace que los enlaces estén en horizontal */
+    display: flex;
+
+    /* Espacio entre cada enlace */
+    gap: 30px;
+
+    /* Centra los enlaces verticalmente */
+    align-items: center;
+}
+
+/* Enlaces del menú */
+#menu a {
+    /* Elimina el subrayado */
+    text-decoration: none;
+
+    /* Color del texto */
+    color: #222;
+
+    /* Tamaño del texto */
+    font-size: 15px;
+}
+
+/* Efecto cuando pasamos el mouse */
+#menu a:hover {
+    color: #a68ca9;
+}
+#hero {
+
+    /* Ancho */
+    width: 80%;
+
+    /* Altura */
+    height: 400px;
+
+    /* Centrado */
+    margin: 10px auto 0;
+
+    /* Necesario para posicionar los elementos internos */
+    position: relative;
+
+    /* Bordes redondeados */
+    border-radius: 12px;
+
+    /* Oculta cualquier contenido que salga */
+    overflow: hidden;
+}
+
+
+/*
+   Imagen principal del hero.
+*/
+.hero-fondo {
+
+    /* Ocupa todo el hero */
+    width: 100%;
+    height: 100%;
+
+    /* Imagen de fondo */
+    background-image:
+        url("img/hero.jpg.jpg");
+
+    /* La imagen cubre todo el espacio */
+    background-size: cover;
+
+    /* Centra la imagen */
+    background-position: center;
+
+    /* Posición */
+    position: absolute;
+
+    top: 0;
+    left: 0;
+}
+
+
+/*
+   Capa que oscurece ligeramente la imagen.
+*/
+.hero-overlay {
+
+    /* Ocupa todo el hero */
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    /* Degradado oscuro hacia transparente */
+    background:
+        linear-gradient(
+            90deg,
+            rgba(194, 187, 187, 0.6),
+            rgba(100, 60, 100, 0.20)
+        );
+}
+
+
+/*
+   Contenido escrito encima de la imagen.
+*/
+.hero-contenido {
+
+    /* Lo colocamos sobre la imagen */
+    position: absolute;
+
+    /* Distancia desde la izquierda */
+    left: 8%;
+
+    /* Distancia desde arriba */
+    top: 20%;
+
+    /* Color blanco */
+    color: white;
+
+    /* Ancho máximo */
+    width: 330px;
+}
+
+
+/*
+   Título del hero.
+*/
+.hero-contenido h1 {
+
+    /* Tipo de letra */
+    font-family: Georgia, "Times New Roman", serif;
+
+    /* Tamaño */
+    font-size: 34px;
+
+    /* Grosor */
+    font-weight: normal;
+
+    /* Altura entre líneas */
+    line-height: 1.1;
+
+    /* Espacio inferior */
+    margin-bottom: 15px;
+}
+
+
+/*
+   Texto secundario.
+*/
+.hero-contenido p {
+
+    font-size: 12px;
+
+    margin-bottom: 22px;
+}
+
+#entregas {
+
+    /* Ancho */
+    width: 75%;
+
+    /* Centrado */
+    margin: 70px auto 0;
+
+    /* Texto centrado */
+    text-align: center;
+}
+
+#entregas h2,
+#precios {
+
+    /* Ancho de la sección */
+    width: 62%;
+
+    /* Centra toda la sección */
+    margin: 70px auto 0;
+
+    /* Texto centrado */
+    text-align: center;
+}
+.subtitulo {
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 18px;
+
+    color: #222;
+
+    margin-bottom: 30px;
+}
+.ubicaciones {
+
+    /* Coloca los botones en una fila */
+    display: flex;
+
+    /* Centra los elementos */
+    justify-content: center;
+
+    /* Espacio entre botones */
+    gap: 10px;
+
+    /* Permite que bajen de línea en pantallas pequeñas */
+    flex-wrap: wrap;
+}
+.ubicacion {
+
+    /* Fondo morado */
+    background-color: #b39ab7;
+
+    /* Color negro */
+    color: #111;
+
+    /* Elimina subrayado */
+    text-decoration: none;
+
+    /* Tamaño */
+    width: 220px;
+
+    /* Alto */
+    height: 34px;
+
+    /* Bordes redondeados */
+    border-radius: 15px;
+
+    /* Centrar contenido */
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    /* Tamaño de letra */
+    font-size: 20px;
+}
+.icono-ubicacion {
+
+    /* Tamaño */
+    font-size: 24px;
+
+    /* Espacio */
+    margin-right: 5px;
+}
+
+#precios {
+
+    /* Ancho de la sección */
+    width: 62%;
+
+    /* Centrado */
+    margin: 70px auto 0;
+
+    /* Texto */
+    text-align: center;
+}
+
+.filtros {
+
+    /* Los botones aparecen horizontalmente */
+    display: flex;
+
+    /* Centrar */
+    justify-content: center;
+
+    /* Espacio */
+    gap: 6px;
+
+    /* Margen inferior */
+    margin-bottom: 25px;
+
+    /* Permite saltos de línea */
+    flex-wrap: wrap;
+}
+.filtro {
+
+    /* Fondo */
+    background-color: transparent;
+
+    /* Borde */
+    border: 1px solid #d0d0d0;
+
+    /* Bordes redondos */
+    border-radius: 15px;
+
+    /* Espaciado */
+    padding: 4px 12px;
+
+    /* Tamaño */
+    font-size: 15px;
+
+    /* Color */
+    color: #777;
+
+    /* Cursor */
+    cursor: pointer;
+}
+.filtro.activo {
+
+    /* Fondo morado */
+    background-color: #b39ab7;
+
+    /* Texto blanco */
+    color: white;
+
+    /* Elimina el borde */
+    border-color: #b39ab7;
+}
+
+/* =====================================================
+   GALERÍA DE PRODUCTOS
+   ===================================================== */
+
+.galeria {
+
+    /* Utilizamos Grid para organizar las tablas */
+    display: grid;
+
+    /* Tres columnas iguales */
+    grid-template-columns: repeat(3, 1fr);
+
+    /* ESPACIO ENTRE LAS TABLAS */
+    column-gap: 18px;
+    row-gap: 25px;
+
+    /* Ancho disponible para la galería */
+    width: 100%;
+
+    /* Centra la galería */
+    margin: 0 auto;
+
+    /* Alineación del texto */
+    text-align: left;
+}
+
+
+/* =====================================================
+   PRODUCTO
+   ===================================================== */
+
+.producto {
+
+    /* Ocupa todo el espacio de su columna */
+    width: 100%;
+}
+
+
+/* =====================================================
+   IMAGEN DE CADA PRODUCTO
+   ===================================================== */
+
+.producto img {
+
+    /* La imagen ocupa todo el ancho */
+    width: 100%;
+
+    /* MISMO ANCHO Y ALTO = CUADRADA */
+    aspect-ratio: 1 / 1;
+
+    /* También establecemos una altura */
+    height: auto;
+
+    /* Recorta la imagen sin deformarla */
+    object-fit: cover;
+
+    /* Esquinas redondeadas */
+    border-radius: 6px;
+
+    /* Evita espacios extra debajo */
+    display: block;
+
+    /* Espacio entre imagen y título */
+    margin-bottom: 8px;
+}
+
+
+/* =====================================================
+   TÍTULO
+   ===================================================== */
+
+.producto h3 {
+
+    font-size: 15px;
+
+    color: #222;
+
+    margin-top: 0;
+
+    margin-bottom: 4px;
+}
+
+
+/* =====================================================
+   DESCRIPCIÓN
+   ===================================================== */
+
+.producto p {
+
+    font-size: 12px;
+
+    line-height: 1.3;
+
+    color: #777;
+
+    margin-top: 0;
+}
+#acerca {
+
+    /* Ancho */
+    width: 60%;
+
+    /* Centrado */
+    margin: 65px auto 0;
+
+    /* Coloca imagen y texto lado a lado */
+    display: grid;
+
+    /* Primera columna para imagen,
+       segunda para texto */
+    grid-template-columns: 180px 1fr;
+
+    /* Separación */
+    gap: 10px;
+
+    /* Alineación */
+    align-items: start;
+}
+.acerca-imagen img {
+
+    /* Ancho */
+    width: 180px;
+
+    /* Alto */
+    height: 225px;
+
+    /* Recorta manteniendo proporción */
+    object-fit: cover;
+
+    /* Bordes */
+    border-radius: 5px;
+}
+.acerca-texto {
+
+    /* Espacio superior */
+    padding-top: 0;
+}
+.etiqueta {
+
+    /* Color */
+    color: #a98cad;
+
+    /* Tamaño */
+    font-size: 25px;
+
+    /* Se comporta como bloque */
+    display: block;
+
+    /* Margen */
+    margin-bottom: 10px;
+}
+.acerca-texto h2 {
+
+    /* Tipografía */
+    font-family: Georgia, "Times New Roman", serif;
+
+    /* Tamaño */
+    font-size: 27px;
+
+    /* Grosor */
+    font-weight: normal;
+
+    /* Altura */
+    line-height: 1.08;
+
+    /* Color */
+    color: #444;
+
+    /* Margen inferior */
+    margin-bottom: 15px;
+}
+.acerca-texto p {
+
+    /* Tamaño */
+    font-size: 15px;
+
+    /* Altura */
+    line-height: 1.4;
+
+    /* Color */
+    color: #666;
+
+    /* Espacio */
+    margin-bottom: 13px;
+}
+.acerca-texto .btn {
+
+    /* Margen superior */
+    margin-top: 15px;
+}
+#contacto {
+
+    /* Centrado */
+    text-align: center;
+
+    /* Separación */
+    margin: 80px auto 50px;
+
+    /* Ancho */
+    width: 70%;
+}
+#contacto h2 {
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-weight: normal;
+
+    font-size: 25px;
+
+    margin-bottom: 10px;
+}
+#contacto p {
+
+    font-size: 15px;
+
+    margin-bottom: 20px;
+}
+
+footer {
+
+    /* Línea superior */
+    border-top: 1px solid #ddd;
+
+    /* Espaciado */
+    padding: 25px;
+
+    /* Texto centrado */
+    text-align: center;
+
+    /* Tamaño */
+    font-size: 10px;
+
+    /* Color */
+    color: #777;
+}
+
+@media (max-width: 800px) {
+
+    /*
+       Reducimos el ancho del encabezado.
+    */
+    #cabecera {
+        width: 90%;
+    }
+
+
+    /*
+       El menú tendrá menos separación.
+    */
+    #menu {
+        gap: 12px;
+    }
+
+
+    /*
+       El hero ocupa casi toda la pantalla.
+    */
+    #hero {
+        width: 90%;
+    }
+
+
+    /*
+       Cambiamos la galería a dos columnas.
+    */
+    .galeria {
+
+        /* Dos columnas */
+        grid-template-columns: repeat(2, 1fr);
+
+        /* Espacio entre las tablas */
+        column-gap: 15px;
+        row-gap: 25px;
+    }
+
+
+    /*
+       La sección acerca ocupa más espacio.
+    */
+    #acerca {
+        width: 80%;
+    }
+
+}
+
+
+
+/* =============================================================
+   DISEÑO PARA CELULARES
+   ============================================================= */
+
+@media (max-width: 600px) {
+
+    /*
+       El encabezado cambia a columna.
+    */
+    #cabecera {
+
+        height: auto;
+
+        padding: 15px 0;
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+
+    /*
+       Menú vertical.
+    */
+    #menu {
+
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+
+    /*
+       Hero más pequeño.
+    */
+    #hero {
+
+        width: 92%;
+
+        height: 450px;
+    }
+
+
+    /*
+       Título del hero más pequeño.
+    */
+    .hero-contenido h1 {
+
+        font-size: 30px;
+    }
+
+
+    /*
+       La galería pasa a una sola columna.
+    */
+    .galeria {
+
+        /* Una sola columna */
+        grid-template-columns: 1fr;
+
+        /* Espacio vertical */
+        row-gap: 25px;
+    }
+
+
+    /*
+       Las secciones ocupan más espacio.
+    */
+    #precios,
+    #acerca,
+    #entregas {
+
+        width: 90%;
+    }
+
+
+    /*
+       La sección acerca deja de tener dos columnas.
+    */
+    #acerca {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    /*
+       La imagen se centra.
+    */
+    .acerca-imagen {
+
+        text-align: center;
+    }
+
+
+    /*
+       La imagen ocupa menos espacio.
+    */
+    .acerca-imagen img {
+
+        width: 200px;
+    }
+
+}

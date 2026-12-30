@@ -1,0 +1,7 @@
+{
+  "name": "cheese-and-deli",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Página web de catálogo y promoción de tablas de queso.",
+  "dependencies": {}
+}
